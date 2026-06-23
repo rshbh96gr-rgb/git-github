@@ -22,3 +22,4 @@
 **git log**
 > Kya karta hai: Poora commit history dikhata hai
 > Example: git log --oneline
+**git commit -m 'message'**
