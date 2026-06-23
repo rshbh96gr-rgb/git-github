@@ -24,3 +24,4 @@
 > Example: git log --oneline
 **git commit -m 'message'**
 **git pull** - remote se changes lana
+**git push** - local commits ko GitHub pe bhejna
